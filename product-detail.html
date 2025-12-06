@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshCart | Product Detail</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="brand">
+            <img src="assets/images/logo2.png" alt="Fresh Cart Logo" class="logo">
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li class="nav-icon">
+                <a href="cart.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+            </li>
+            <li class="nav-icon">
+                <a href="auth.html">
+                    <i class="fa-solid fa-user"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+</header>
+
+<main class="product-detail">
+
+    <div class="detail-container">
+
+        <div class="detail-image">
+            <img src="assets/products/product1.jpg" alt="Fresh Apple">
+        </div>
+
+        <div class="detail-info">
+            <h1>Fresh Red Apple</h1>
+            <p class="price">$7.99 / kg</p>
+
+            <div class="quantity-box">
+                <button class="qty-btn" id="minus-btn">-</button>
+                <span class="qty-value" id="qty-value">1</span>
+                <button class="qty-btn" id="plus-btn">+</button>
+            </div>
+
+            <label for="unit-select">Choose amount:</label>
+            <select id="unit-select">
+                <option value="1kg">1 kg</option>
+                <option value="2kg">2 kg</option>
+                <option value="box">Box (10 kg)</option>
+            </select>
+
+            <button class="add-to-cart">Add to Cart</button>
+
+            <p class="description">
+                Enjoy crisp, juicy, and freshly picked red apples. Perfect for snacking,
+                baking, or adding natural sweetness to your dishes. Sourced from organic
+                farms with no preservatives or artificial treatments.
+            </p>
+
+            <a href="products.html" class="btn" style="margin-top: 20px;">Back to Products</a>
+        </div>
+
+    </div>
+
+</main>
+
+
+<footer>
+    <p>© 2025 FreshCart. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

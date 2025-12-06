@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FreshCart | Login / Signup</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="brand">
+            <img src="assets/images/logo2.png" alt="Fresh Cart Logo" class="logo">
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li class="nav-icon">
+                <a href="cart.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <div class="auth-container">
+        
+        <!-- Login -->
+        <form id="loginForm" class="auth-form active">
+            <h2>Login</h2>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button class="btn">Login</button>
+            <p>Don't have an account? <span onclick="toggleForms()">Create one</span></p>
+        </form>
+
+        <!-- Signup -->
+        <form id="signupForm" class="auth-form">
+            <h2>Create Account</h2>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button class="btn">Sign Up</button>
+            <p>Already have an account? <span onclick="toggleForms()">Login</span></p>
+        </form>
+
+    </div>
+</main>
+
+<footer>
+    <p>© 2025 FreshCart. All rights reserved.</p>
+</footer>
+
+<script>
+function toggleForms() {
+    document.getElementById("loginForm").classList.toggle("active");
+    document.getElementById("signupForm").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
